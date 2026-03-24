@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SkyCast | Weather Portfolio Project</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="background-glow glow-1"></div>
+    <div class="background-glow glow-2"></div>
+
+    <main class="app">
+        <section class="hero">
+            <p class="badge">Portfolio Project</p>
+            <h1>SkyCast Weather</h1>
+            <p class="subtitle">
+                Search any city and view current weather details with a clean modern interface.
+            </p>
+        </section>
+
+        <form class="weatherForm">
+            <div class="inputWrapper">
+                <input
+                    type="text"
+                    class="cityInput"
+                    placeholder="Search city..."
+                    autocomplete="off"
+                />
+            </div>
+            <button type="submit" class="searchBtn">Search</button>
+        </form>
+
+        <section class="statusBox" id="statusBox"></section>
+
+        <section class="weatherCard hidden" id="weatherCard">
+            <div class="topRow">
+                <div>
+                    <p class="label">Current Weather</p>
+                    <h2 class="cityDisplay">Tbilisi</h2>
+                    <p class="descDisplay">Clear sky</p>
+                </div>
+                <div class="weatherEmoji">☀️</div>
+            </div>
+
+            <div class="tempRow">
+                <p class="tempDisplay">24.0°C</p>
+                <p class="feelsLikeDisplay">Feels like 23.0°C</p>
+            </div>
+
+            <div class="detailsGrid">
+                <div class="detailBox">
+                    <span class="detailLabel">Humidity</span>
+                    <span class="humidityDisplay">70%</span>
+                </div>
+                <div class="detailBox">
+                    <span class="detailLabel">Wind</span>
+                    <span class="windDisplay">4.2 m/s</span>
+                </div>
+                <div class="detailBox">
+                    <span class="detailLabel">Pressure</span>
+                    <span class="pressureDisplay">1012 hPa</span>
+                </div>
+                <div class="detailBox">
+                    <span class="detailLabel">Min / Max</span>
+                    <span class="minMaxDisplay">18°C / 26°C</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="forecastSection hidden" id="forecastSection">
+            <div class="sectionHeader">
+                <h3>Forecast</h3>
+                <p>Next time blocks</p>
+            </div>
+            <div class="forecastGrid" id="forecastGrid"></div>
+        </section>
+    </main>
+
+    <script src="index.js"></script>
+</body>
+</html>
